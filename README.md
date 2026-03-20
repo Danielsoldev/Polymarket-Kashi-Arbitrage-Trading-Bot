@@ -1,5 +1,4 @@
 # Kalshi + Polymarket Arbitrage Bot
-![Kalshi + Polymarket Arbitrage Banner](image/banner.jpg)
 
 High-profit-focused Bitcoin 15-minute arbitrage bot for **Kalshi + Polymarket**.
 It watches both venues, detects cross-market mispricing, and executes paired entries when the edge is inside your configured band.

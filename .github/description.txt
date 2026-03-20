@@ -1,0 +1,1 @@
+Automated Polymarket copy trading bot — mirrors top traders in real time with on-chain execution on Polygon.
